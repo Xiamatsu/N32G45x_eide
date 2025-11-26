@@ -1,0 +1,141 @@
+[2025-11-26 17:41:02]	[info] incremental build: 4 source files changed
+These source files will be recompiled
+---
+'c:\MCU\N32G45x_eide\_std_examples\LedBlink\Src\main.c': object (.o) file not exist
+'c:\MCU\N32G45x_eide\_std_examples\LedBlink\Src\n32g45x_it.c': object (.o) file not exist
+'c:\MCU\N32G45x_eide\_std_examples\LedBlink\System\startup_n32g45x_gcc.s': object (.o) file not exist
+'c:\MCU\N32G45x_eide\_std_examples\LedBlink\System\system_n32g45x.c': object (.o) file not exist
+
+[2025-11-26 17:41:02]	compilation failed at : "c:\MCU\N32G45x_eide\_std_examples\LedBlink\Src\main.c", exit code: 1
+command: 
+  "c:\xpack\xpack-arm-none-eabi-gcc-14.2.1-1.1\bin\arm-none-eabi-gcc.exe" -c -xc -std=c23 -I../Inc -I../../../Drivers/CMSIS/Core -I../../../Drivers/CMSIS/Device -I../../../Drivers/CMSIS/STD/inc -D"N32G452CC" -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -Og -Wall -g -ffunction-sections -fdata-sections -funsigned-char --specs=nano.specs -o ./Debug/.obj/__/Src/main.o -MMD ./../Src/main.c
+   at unify_builder.Program.Main(String[] args_)
+---
+In file included from ./../Src/main.c:35:
+../Inc/main.h:43:10: fatal error: n32g45x.h: No such file or directory
+   43 | #include "n32g45x.h"
+      |          ^~~~~~~~~~~
+compilation terminated.
+
+[2025-11-26 17:43:07]	[info] incremental build: 4 source files changed
+These source files will be recompiled
+---
+'c:\MCU\N32G45x_eide\_std_examples\LedBlink\Src\main.c': object (.o) file not exist
+'c:\MCU\N32G45x_eide\_std_examples\LedBlink\Src\n32g45x_it.c': object (.o) file not exist
+'c:\MCU\N32G45x_eide\_std_examples\LedBlink\System\startup_n32g45x_gcc.s': object (.o) file not exist
+'c:\MCU\N32G45x_eide\_std_examples\LedBlink\System\system_n32g45x.c': object (.o) file not exist
+
+[2025-11-26 17:43:07]	compilation failed at : "c:\MCU\N32G45x_eide\_std_examples\LedBlink\Src\main.c", exit code: 1
+command: 
+  "c:\xpack\xpack-arm-none-eabi-gcc-14.2.1-1.1\bin\arm-none-eabi-gcc.exe" -c -xc -std=c23 -I../Inc -I../../../Drivers/CMSIS/Core -I../../../Drivers/CMSIS/Device -I../../../Drivers/CMSIS/STD/inc -D"N32G452CC" -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -Og -Wall -g -ffunction-sections -fdata-sections -funsigned-char --specs=nano.specs -o ./Debug/.obj/__/Src/main.o -MMD ./../Src/main.c
+   at unify_builder.Program.Main(String[] args_)
+---
+In file included from ./../Src/main.c:35:
+../Inc/main.h:43:10: fatal error: n32g45x.h: No such file or directory
+   43 | #include <n32g45x.h>
+      |          ^~~~~~~~~~~
+compilation terminated.
+
+[2025-11-26 17:44:20]	[info] incremental build: 4 source files changed
+These source files will be recompiled
+---
+'c:\MCU\N32G45x_eide\_std_examples\LedBlink\Src\main.c': object (.o) file not exist
+'c:\MCU\N32G45x_eide\_std_examples\LedBlink\Src\n32g45x_it.c': object (.o) file not exist
+'c:\MCU\N32G45x_eide\_std_examples\LedBlink\System\startup_n32g45x_gcc.s': object (.o) file not exist
+'c:\MCU\N32G45x_eide\_std_examples\LedBlink\System\system_n32g45x.c': object (.o) file not exist
+
+[2025-11-26 17:44:21]	compilation failed at : "c:\MCU\N32G45x_eide\_std_examples\LedBlink\Src\main.c", exit code: 1
+command: 
+  "c:\xpack\xpack-arm-none-eabi-gcc-14.2.1-1.1\bin\arm-none-eabi-gcc.exe" -c -xc -std=c23 -I../Inc -I../../../Driver/CMSIS/Core -I../../../Driver/CMSIS/Device -I../../../Driver/CMSIS/STD/inc -D"N32G452CC" -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -Og -Wall -g -ffunction-sections -fdata-sections -funsigned-char --specs=nano.specs -o ./Debug/.obj/__/Src/main.o -MMD ./../Src/main.c
+   at unify_builder.Program.Main(String[] args_)
+---
+In file included from ../../../Driver/CMSIS/Device/n32g45x.h:202,
+                 from ../Inc/main.h:43,
+                 from ./../Src/main.c:35:
+../../../Driver/CMSIS/Core/core_cm4.h:105:8: error: #error "Compiler generates FPU instructions for a device without an FPU (check __FPU_PRESENT)"
+  105 |       #error "Compiler generates FPU instructions for a device without an FPU (check __FPU_PRESENT)"
+      |        ^~~~~
+In file included from ../../../Driver/CMSIS/Device/n32g45x.h:8985:
+../../../Driver/CMSIS/Device/n32g45x_conf.h:40:10: fatal error: n32g45x_adc.h: No such file or directory
+   40 | #include "n32g45x_adc.h"
+      |          ^~~~~~~~~~~~~~~
+compilation terminated.
+
+[2025-11-26 17:45:21]	[info] incremental build: 4 source files changed
+These source files will be recompiled
+---
+'c:\MCU\N32G45x_eide\_std_examples\LedBlink\Src\main.c': object (.o) file not exist
+'c:\MCU\N32G45x_eide\_std_examples\LedBlink\Src\n32g45x_it.c': object (.o) file not exist
+'c:\MCU\N32G45x_eide\_std_examples\LedBlink\System\startup_n32g45x_gcc.s': object (.o) file not exist
+'c:\MCU\N32G45x_eide\_std_examples\LedBlink\System\system_n32g45x.c': object (.o) file not exist
+
+[2025-11-26 17:45:22]	compilation failed at : "c:\MCU\N32G45x_eide\_std_examples\LedBlink\Src\main.c", exit code: 1
+command: 
+  "c:\xpack\xpack-arm-none-eabi-gcc-14.2.1-1.1\bin\arm-none-eabi-gcc.exe" -c -xc -std=c23 -I../Inc -I../../../Driver/CMSIS/Core -I../../../Driver/CMSIS/Device -I../../../Driver/CMSIS/STD/inc -D"N32G452CC" -D"__FPU_PRESENT" -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -Og -Wall -g -ffunction-sections -fdata-sections -funsigned-char --specs=nano.specs -o ./Debug/.obj/__/Src/main.o -MMD ./../Src/main.c
+   at unify_builder.Program.Main(String[] args_)
+---
+In file included from ../../../Driver/CMSIS/Device/n32g45x.h:8985,
+                 from ../Inc/main.h:43,
+                 from ./../Src/main.c:35:
+../../../Driver/CMSIS/Device/n32g45x_conf.h:40:10: fatal error: n32g45x_adc.h: No such file or directory
+   40 | #include "n32g45x_adc.h"
+      |          ^~~~~~~~~~~~~~~
+compilation terminated.
+
+[2025-11-26 17:46:23]	[info] incremental build: 4 source files changed
+These source files will be recompiled
+---
+'c:\MCU\N32G45x_eide\_std_examples\LedBlink\Src\main.c': object (.o) file not exist
+'c:\MCU\N32G45x_eide\_std_examples\LedBlink\Src\n32g45x_it.c': object (.o) file not exist
+'c:\MCU\N32G45x_eide\_std_examples\LedBlink\System\startup_n32g45x_gcc.s': object (.o) file not exist
+'c:\MCU\N32G45x_eide\_std_examples\LedBlink\System\system_n32g45x.c': object (.o) file not exist
+
+[2025-11-26 17:46:24]	link failed !, exit code: 1
+   at unify_builder.Program.Main(String[] args_)
+---
+C:/xpack/xpack-arm-none-eabi-gcc-14.2.1-1.1/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/bin/ld.exe: ./Debug/.obj/__/Src/main.o: in function `LedInit':
+c:\MCU\N32G45x_eide\_std_examples\LedBlink\EIDE/./../Src/main.c:99:(.text.LedInit+0x46): undefined reference to `GPIO_InitPeripheral'
+C:/xpack/xpack-arm-none-eabi-gcc-14.2.1-1.1/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/bin/ld.exe: c:\MCU\N32G45x_eide\_std_examples\LedBlink\EIDE/./../Src/main.c:63:(.text.LedInit+0x52): undefined reference to `RCC_EnableAPB2PeriphClk'
+C:/xpack/xpack-arm-none-eabi-gcc-14.2.1-1.1/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/bin/ld.exe: c:\MCU\N32G45x_eide\_std_examples\LedBlink\EIDE/./../Src/main.c:67:(.text.LedInit+0x5c): undefined reference to `RCC_EnableAPB2PeriphClk'
+C:/xpack/xpack-arm-none-eabi-gcc-14.2.1-1.1/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/bin/ld.exe: c:\MCU\N32G45x_eide\_std_examples\LedBlink\EIDE/./../Src/main.c:71:(.text.LedInit+0x66): undefined reference to `RCC_EnableAPB2PeriphClk'
+C:/xpack/xpack-arm-none-eabi-gcc-14.2.1-1.1/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/bin/ld.exe: c:\MCU\N32G45x_eide\_std_examples\LedBlink\EIDE/./../Src/main.c:75:(.text.LedInit+0x70): undefined reference to `RCC_EnableAPB2PeriphClk'
+C:/xpack/xpack-arm-none-eabi-gcc-14.2.1-1.1/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/bin/ld.exe: c:\MCU\N32G45x_eide\_std_examples\LedBlink\EIDE/./../Src/main.c:79:(.text.LedInit+0x7a): undefined reference to `RCC_EnableAPB2PeriphClk'
+C:/xpack/xpack-arm-none-eabi-gcc-14.2.1-1.1/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/bin/ld.exe: ./Debug/.obj/__/Src/main.o:c:\MCU\N32G45x_eide\_std_examples\LedBlink\EIDE/./../Src/main.c:83: more undefined references to `RCC_EnableAPB2PeriphClk' follow
+Memory region         Used Size  Region Size  %age Used
+           FLASH:        1440 B       512 KB      0.27%
+             RAM:        2592 B       128 KB      1.98%
+collect2.exe: error: ld returned 1 exit status
+
+
+[2025-11-26 17:47:47]	[info] incremental build: 2 source files changed
+These source files will be recompiled
+---
+'c:\MCU\N32G45x_eide\Driver\STD\src\n32g45x_gpio.c': object (.o) file not exist
+'c:\MCU\N32G45x_eide\Driver\STD\src\n32g45x_rcc.c': object (.o) file not exist
+
+[2025-11-26 17:47:47]	[done]
+	build successfully !
+
+[2025-11-26 21:12:22]	[done]
+	build successfully !
+
+[2025-11-26 21:20:44]	[info] incremental build: 1 source files changed
+These source files will be recompiled
+---
+'c:\MCU\N32G45x_eide\_std_examples\LedBlink\Src\main.c': source file has been changed.
+
+[2025-11-26 21:20:44]	[done]
+	build successfully !
+
+[2025-11-26 21:23:43]	[done]
+	build successfully !
+
+[2025-11-26 21:32:56]	[done]
+	build successfully !
+
+[2025-11-26 21:39:59]	[done]
+	build successfully !
+
+[2025-11-26 21:41:59]	[done]
+	build successfully !
+

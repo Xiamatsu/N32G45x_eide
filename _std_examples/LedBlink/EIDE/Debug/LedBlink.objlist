@@ -1,0 +1,6 @@
+./Debug/.obj/__/__/__/Driver/STD/src/n32g45x_gpio.o
+./Debug/.obj/__/__/__/Driver/STD/src/n32g45x_rcc.o
+./Debug/.obj/__/Src/main.o
+./Debug/.obj/__/Src/n32g45x_it.o
+./Debug/.obj/__/System/startup_n32g45x_gcc.o
+./Debug/.obj/__/System/system_n32g45x.o

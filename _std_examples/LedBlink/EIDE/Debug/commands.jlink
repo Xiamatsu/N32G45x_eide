@@ -1,0 +1,6 @@
+r
+halt
+loadfile "c:\MCU\N32G45x_eide\_std_examples\LedBlink\EIDE\Debug\LedBlink.hex"
+r
+go
+exit

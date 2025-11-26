@@ -1,0 +1,8 @@
+-L../../../Drivers/CMSIS/Device -L../../../Drivers/CMSIS/STD/src -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -T c:/MCU/N32G45x_eide/_std_examples/LedBlink/System/n32g45xxC.ld -Wl,--gc-sections -Wl,--print-memory-usage --specs=nano.specs -Wl,--no-warn-rwx-segments
+-Wl,-Map=./Debug/LedBlink.map
+-o ./Debug/LedBlink.elf ./Debug/.obj/__/__/__/Driver/STD/src/n32g45x_gpio.o
+./Debug/.obj/__/__/__/Driver/STD/src/n32g45x_rcc.o
+./Debug/.obj/__/Src/main.o
+./Debug/.obj/__/Src/n32g45x_it.o
+./Debug/.obj/__/System/startup_n32g45x_gcc.o
+./Debug/.obj/__/System/system_n32g45x.o -lm

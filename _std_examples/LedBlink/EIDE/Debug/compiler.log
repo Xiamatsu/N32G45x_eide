@@ -1,0 +1,14 @@
+>>> cc
+
+
+
+
+
+
+
+
+>>> ld
+
+Memory region         Used Size  Region Size  %age Used
+           FLASH:        1692 B       256 KB      0.65%
+             RAM:        2592 B       144 KB      1.76%

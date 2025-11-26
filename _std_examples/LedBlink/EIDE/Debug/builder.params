@@ -1,0 +1,106 @@
+{
+    "name": "LedBlink",
+    "target": "Debug",
+    "toolchain": "GCC",
+    "toolchainLocation": "c:\\xpack\\xpack-arm-none-eabi-gcc-14.2.1-1.1",
+    "toolchainCfgFile": "c:\\Users\\User\\.vscode\\extensions\\cl.eide-3.26.1\\res\\data\\models/arm.gcc.model.json",
+    "buildMode": "fast|multhread",
+    "showRepathOnLog": true,
+    "threadNum": 16,
+    "rootDir": "c:\\MCU\\N32G45x_eide\\_std_examples\\LedBlink\\EIDE",
+    "dumpPath": "Debug",
+    "outDir": "Debug",
+    "incDirs": [
+        "../Inc",
+        "../../../Driver/CMSIS/Core",
+        "../../../Driver/CMSIS/Device",
+        "../../../Driver/STD/inc"
+    ],
+    "libDirs": [
+        "../../../Drivers/CMSIS/Device",
+        "../../../Drivers/CMSIS/STD/src"
+    ],
+    "defines": [
+        "N32G452CC",
+        "__FPU_PRESENT"
+    ],
+    "sourceList": [
+        "../../../Driver/STD/src/n32g45x_gpio.c",
+        "../../../Driver/STD/src/n32g45x_rcc.c",
+        "../Src/main.c",
+        "../Src/n32g45x_it.c",
+        "../System/startup_n32g45x_gcc.s",
+        "../System/system_n32g45x.c"
+    ],
+    "alwaysInBuildSources": [],
+    "sourceParams": {},
+    "options": {
+        "version": 5,
+        "afterBuildTasks": [
+            {
+                "name": "make disasm",
+                "abortAfterFailed": false,
+                "command": "arm-none-eabi-objdump -S ${OutDir}\\${ProjectName}.elf > ${OutDir}\\${ProjectName}.lst",
+                "disable": false
+            }
+        ],
+        "asm-compiler": {},
+        "beforeBuildTasks": [],
+        "c/cpp-compiler": {
+            "language-c": "c23",
+            "language-cpp": "c++23",
+            "one-elf-section-per-data": true,
+            "one-elf-section-per-function": true,
+            "optimization": "level-debug",
+            "warnings": "all-warnings"
+        },
+        "global": {
+            "$float-abi-type": "hard",
+            "arm-thumb-mode": "thumb",
+            "output-debug-info": "enable",
+            "use-newlib-nano": true,
+            "toolPrefix": "arm-none-eabi-",
+            "microcontroller-cpu": "cortex-m4-sp",
+            "microcontroller-fpu": "cortex-m4-sp",
+            "microcontroller-float": "cortex-m4-sp",
+            "$arch-extensions": "",
+            "$clang-arch-extensions": "",
+            "$armlink-arch-extensions": ""
+        },
+        "linker": {
+            "$toolName": "gcc",
+            "LD_FLAGS": "-Wl,--no-warn-rwx-segments",
+            "LIB_FLAGS": "-lm",
+            "output-format": "elf",
+            "remove-unused-input-sections": true,
+            "link-scatter": [
+                "c:/MCU/N32G45x_eide/_std_examples/LedBlink/System/n32g45xxC.ld"
+            ]
+        }
+    },
+    "env": {
+        "workspaceFolder": "c:\\MCU\\N32G45x_eide\\_std_examples\\LedBlink\\EIDE",
+        "workspaceFolderBasename": "EIDE",
+        "OutDir": "c:\\MCU\\N32G45x_eide\\_std_examples\\LedBlink\\EIDE\\.\\Debug",
+        "OutDirRoot": ".",
+        "OutDirBase": ".\\Debug",
+        "ProjectName": "LedBlink",
+        "ConfigName": "Debug",
+        "ProjectRoot": "c:\\MCU\\N32G45x_eide\\_std_examples\\LedBlink\\EIDE",
+        "ExecutableName": "c:\\MCU\\N32G45x_eide\\_std_examples\\LedBlink\\EIDE\\.\\Debug\\LedBlink",
+        "ChipPackDir": "",
+        "ChipName": "",
+        "SYS_Platform": "win32",
+        "SYS_DirSep": "\\",
+        "SYS_DirSeparator": "\\",
+        "SYS_PathSep": ";",
+        "SYS_PathSeparator": ";",
+        "SYS_EOL": "\r\n",
+        "EIDE_BUILDER_DIR": "c:\\Users\\User\\.vscode\\extensions\\cl.eide-3.26.1\\res\\tools\\win32\\unify_builder",
+        "EIDE_BINARIES_VER": "12.1.1",
+        "EIDE_MSYS": "C:\\Users\\User\\.eide\\bin\\builder\\msys\\bin",
+        "EIDE_PY3_CMD": "C:\\Users\\User\\.eide\\bin\\python36\\python3.exe",
+        "ToolchainRoot": "c:\\xpack\\xpack-arm-none-eabi-gcc-14.2.1-1.1"
+    },
+    "sysPaths": []
+}
